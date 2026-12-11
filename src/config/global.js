@@ -5,7 +5,20 @@ export default {
       'El componente formativo Verificación de mecanismos de reporte y determinación de acciones de mejora según contexto aborda los procedimientos para evaluar el cumplimiento de las medidas de seguridad y los mecanismos de reporte en Misión Médica. Promueve el análisis de los resultados de verificación y la identificación de oportunidades de mejora, con el propósito de fortalecer la protección del personal sanitario y favorecer la continuidad de los servicios de salud en contextos de violencia y situaciones de riesgo.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
-    imagenesDecorativasBanner: [],
+    imagenesDecorativasBanner: [
+      {
+        clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.png',
+      },
+      {
+        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-3.png',
+      },
+      {
+        clases: ['banner-principal-decorativo-3', 'd-none', 'd-lg-block'],
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.png',
+      },
+    ],
   },
   menuPrincipal: {
     menu: [
