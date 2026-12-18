@@ -208,7 +208,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/material.zip',
+        download: 'downloads/33130237_CF02_CFA.zip',
       },
       {
         icono: 'fas fa-download',

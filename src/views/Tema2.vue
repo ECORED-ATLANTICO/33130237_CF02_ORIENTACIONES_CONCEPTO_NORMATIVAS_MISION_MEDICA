@@ -110,7 +110,7 @@
         .container
           .row.align-items-center.bg-color-02.mb-0.p-3.br-15
             .col-lg-12
-              p.mb-0 Su adecuada realización permite documentar las circunstancias del evento, identificar las afectaciones y proporcionar información útil para el análisis institucional, la adopción de medidas de protección y el seguimiento de las situaciones reportadas. A continuación, se muestra cómo es el procedimiento general para el diligenciamiento:
+              p.mb-0 Su adecuada realización permite documentar las circunstancias del evento, identificar las afectaciones y proporcionar información útil para el análisis institucional, la adopción de medidas de protección y el seguimiento de las situaciones reportadas. A continuación, se evidencia cómo es el procedimiento general para el diligenciamiento:
 
     .bg-full-width.bg-fondo-01.p-lg-5.p-5.mb-4
       SlyderA(tipo="b").bg-color-white.p-2.p-lg-3.tarjeta
@@ -299,7 +299,7 @@
         .col-lg-auto.d-none.d-lg-flex.order-2
           img.d-none.d-lg-flex(src="@/assets/curso/tema2/img24.svg", style="max-width: 90px", alt="").mx-auto
         .col-lg.order-1
-          p.mb-0 #[strong Nota.] Es importante mencionar la diferencia que existe entre ruta del procedimiento de diligenciamiento abordado en el tema anterior (2.3 Diligenciamiento de reportes). El diligenciamiento se enfoca en registrar correctamente la información, mientras que la ruta de atención comprende la coordinación de las acciones institucionales que se desarrollan ante el evento reportado.
+          p.mb-0 #[strong Nota.] Es importante mencionar la diferencia que existe entre la ruta del procedimiento de diligenciamiento abordado en el tema anterior (2.3 Diligenciamiento de reportes). El diligenciamiento se enfoca en registrar correctamente la información, mientras que la ruta de atención comprende la coordinación de las acciones institucionales que se desarrollan ante el evento reportado.
   
   
 </template>

@@ -132,7 +132,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/tema3/img13.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-2 Comprende una serie de actividades organizadas que permiten comprobar el cumplimiento de los protocolos institucionales, la aplicación de las medidas de protección y la calidad de la información registrada sobre incidentes e infracciones. Su desarrollo requiere utilizar criterios de evaluación, revisar documentos y contrastar evidencias para identificar posibles incumplimientos y oportunidades de mejora.
+        p.mb-2 Comprende una serie de actividades organizadas que permiten comprobar el cumplimiento de los protocolos institucionales, la aplicación de las medidas de protección y la calidad de la información registrada sobre incidentes e infracciones. Su desarrollo requiere utilizar criterios de evaluación, revisar documentos y contrastar evidencias para identificar posibles incumplimientos y oportunidades de mejora.<br>
         p.mb-0 A continuación, se presentan las principales etapas del procedimiento, adaptadas al contexto de las actividades sanitarias:
 
     .bg-full-width.bg-fondo-1
@@ -159,7 +159,7 @@
         .container
           .row.align-items-center.bg-color-01.mb-0.p-3.br-15
             .col-lg-12
-              p.mb-0 Su análisis proporciona información para valorar la efectividad de las medidas implementadas, fortalecer la toma de decisiones y establecer acciones que contribuyan a prevenir nuevos incidentes y mejorar la protección durante las actividades sanitarias.
+              p.mb-2 Su análisis proporciona información para valorar la efectividad de las medidas implementadas, fortalecer la toma de decisiones y establecer acciones que contribuyan a prevenir nuevos incidentes y mejorar la protección durante las actividades sanitarias.
               p.mb-0 Entre los principales resultados de verificación tenemos:
 
     .row.justify-content-center.align-items-center.mb-5
@@ -226,10 +226,10 @@
           .row.bg-fondo-03.br-15.p-0.h-100.justify-content-center.align-content-center
             .col-md-8.col-lg-3.mb-2.mb-lg-0.order-2.order-lg-1.p-lg-0.p-3.d-none.d-lg-block
               figure
-                img(src="@/assets/curso/tema3/img19.png", data-aos="fade-right").w-md-50.mx-md-auto
+                img(src="@/assets/curso/tema3/img19.png", data-aos="fade-right", alt="").w-md-50.mx-md-auto
             .col-lg-7.order-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 A continuación, se invita a consultar el pódcast:
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Cuando un incidente se reporta, la protección comienza"
                 tiempo

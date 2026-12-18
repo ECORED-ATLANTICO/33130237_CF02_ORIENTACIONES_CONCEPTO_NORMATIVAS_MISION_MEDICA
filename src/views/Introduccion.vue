@@ -11,7 +11,7 @@
     .row.mb-lg-4.mb-4.justify-content-center.align-items-center
       .col-lg-4.col-md-8.mb-4.mb-lg-0.order-1.order-lg-1
         figure
-          img(src="@/assets/curso/intro/img01.png", data-aos="zoom-in").mx-auto
+          img(src="@/assets/curso/intro/img01.png", data-aos="zoom-in", alt="").mx-auto
       .col-lg-8.order-2.order-lg-2.mb-0.mb-lg-0
         p.mb-4.mb-lg-3 La protección del personal sanitario y la continuidad de los servicios de salud requieren una revisión permanente de los procedimientos utilizados para prevenir riesgos y responder ante situaciones que puedan afectar la atención. En contextos de conflicto armado y violencia, esta labor adquiere especial importancia, pues permite reconocer dificultades, fortalecer la capacidad de respuesta institucional y promover condiciones más seguras para quienes desarrollan actividades sanitarias.
 

@@ -426,7 +426,7 @@
                 img(src="@/assets/curso/tema3/img19.png", data-aos="fade-right", alt="").w-md-50.mx-md-auto
             .col-lg-7.order-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 A continuación, se invita a ir al siguiente pódcast:
+              p(data-aos="fade-left").mb-4 A continuación, se invita a consultar el pódcast:
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Del hallazgo a la acción: proteger la Misión Médica"
                 tiempo
