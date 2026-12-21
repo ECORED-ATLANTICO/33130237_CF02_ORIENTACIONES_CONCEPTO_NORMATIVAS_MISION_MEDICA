@@ -115,7 +115,7 @@
                   h4.mb-1 Formato de reporte de incidentes e infracciones
                   p.mb-0 Lo invitamos a descargar el siguiente documento que es el formato para reporte de incidentes e infracciones con su respectivo instructivo de diligenciamiento.
                 .col-sm-auto
-                  a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexos/Forrmato_de_reporte_de_incidentes_e_infracciones.pdf')" target="_blank")
+                  a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexos/Formato_de_reporte_de_incidentes_e_infracciones.pdf')" target="_blank")
                     span Descargar
                     i.fas.fa-file-download
 

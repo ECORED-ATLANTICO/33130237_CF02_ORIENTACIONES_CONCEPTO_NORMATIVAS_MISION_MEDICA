@@ -274,7 +274,7 @@
       .container.mb-5
         .row.align-items-center.bg-color-8.mb-0.p-3.br-15
           .col-lg-12
-            p.mb-0 Esta secuencia constituye una organización didáctica del proceso de atención y reporte. El procedimiento oficial del Ministerio contempla diligenciar el formulario, entregarlo a la gerencia institucional o al CRUE (Centro Regulador de Urgencias, Emergencias y Desastres) departamental y remitirlo al correo #[a(href="mailto:emergencias@minsalud.gov.co") emergencias@minsalud.gov.co].
+            p.mb-0 Esta secuencia constituye una organización didáctica del proceso de atención y reporte. El procedimiento oficial del Ministerio contempla diligenciar el formulario, entregarlo a la gerencia institucional o al CRUE (Centro Regulador de Urgencias, Emergencias y Desastres) departamental y remitirlo al correo #[a(href="mailto:emergencias@minsalud.gov.co") emergencias@minsalud.gov.co]
 
       .container
         .titulo-con-imagen.mb-5(data-aos="fade-right")
