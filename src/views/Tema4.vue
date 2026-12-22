@@ -116,7 +116,7 @@
       .row.align-items-center.bg-color-01.mb-0.p-3.br-15
         .col-lg-12
           p.mb-2 Este análisis facilita la formulación de acciones correctivas y preventivas que respondan a las necesidades reales de las instituciones sanitarias y contribuyan a reducir la posibilidad de que se repitan situaciones que comprometan la seguridad y la continuidad de la atención.
-          p.mb-0 Los principales factores que pueden originar los hallazgos son:
+          p.mb-0 Entre los principales factores que pueden originar los hallazgos son:
 
     //- .container.mb-3
     .row.align-items-center.justify-content-center.mb-5
