@@ -233,7 +233,7 @@
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Cuando un incidente se reporta, la protección comienza"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/33130237_CF02_podcast_01.mp3')"
               )
   
 

@@ -430,7 +430,7 @@
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Del hallazgo a la acción: proteger la Misión Médica"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast2.mp3')"
+                :audio="require_src('@/assets/curso/podcast/33130237_CF02_podcast_02.mp3')"
               )
   
 
